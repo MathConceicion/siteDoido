@@ -1,6 +1,6 @@
 :root {
     --primary: #1f4fd8;
-    --secondary: #f5f7fb;
+    --secondary: #F5F5F5;
     --accent: #ff2d95;
     --text-dark: #1c1c1c;
     --text-light: #6b7280;
@@ -27,6 +27,9 @@ a {
 }
 
 
+
+
+/* Parte do Header*/
 header {
     background-color: var(--white);
     border-bottom: 1px solid #e5e7eb;
@@ -97,6 +100,10 @@ header {
     height: 14px;
 }
 
+
+
+
+/* Parte do Hero e Features */
 .hero {
     max-width: 1200px;
     margin: auto;
@@ -146,6 +153,10 @@ header {
     color: var(--text-light);
 }
 
+
+
+
+
 .features {
     max-width: 1200px;
     margin: auto;
@@ -159,6 +170,9 @@ header {
     background-color: var(--white);
     padding: 2rem;
     border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
 }
 
@@ -171,7 +185,119 @@ header {
     font-size: 0.95rem;
 }
 
+.feature img {
+    height: 50px;
+    margin-bottom: 1rem;
+}
 
+
+
+
+/* Parte do Login */
+.login-section {
+    background: linear-gradient(135deg, rgba(31, 79, 216, 0.05) 0%, rgba(255, 45, 149, 0.05) 100%);
+    padding: 4rem 2rem;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.login-container {
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0;
+    background-color: var(--white);
+    border-radius: 20px;
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.15);
+    display: flex;
+    overflow: hidden;
+}
+
+.login-form-wrapper {
+    flex: 1;
+    padding: 3rem 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-container h2 {
+    text-align: left;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.login-container label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    margin-bottom: 1.2rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.login-container input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(31, 79, 216, 0.1);
+}
+
+.login-container button {
+    width: 100%;
+    padding: 0.9rem;
+    background-color: var(--accent);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.login-container button:hover {
+    background-color: #e02685;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(255, 45, 149, 0.3);
+}
+
+.login-img {
+    flex-shrink: 0;
+    width: 45%;
+    overflow: hidden;
+    border-right: 1px solid #e5e7eb;
+    position: relative;
+}
+
+.login-img::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(31, 79, 216, 0.1) 0%, transparent 100%);
+    pointer-events: none;
+}
+
+.login-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background: var(--accent);
+}
+
+
+
+
+/* Parte do rodapé */
 .footer {
     background-color: #0f172a;
     color: #e5e7eb;
@@ -247,6 +373,10 @@ header {
     color: #9ca3af;
 }
 
+
+
+
+/* Responsividade */
 @media (max-width: 900px) {
     .footer-wrapper {
         grid-template-columns: 1fr;
